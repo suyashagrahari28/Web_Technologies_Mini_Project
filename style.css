@@ -1,0 +1,191 @@
+/* ============================================
+   CALCULATOR STYLES
+   ============================================ */
+
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling - centers the calculator on screen */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Main container for centering content */
+.calculator-container {
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Title styling */
+.calculator-title {
+  text-align: center;
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Calculator card - main wrapper */
+.calculator {
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* ============================================
+   DISPLAY SCREEN
+   ============================================ */
+
+/* Display area showing numbers and results */
+.display {
+  background: #f3f4f6;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  min-height: 64px;
+  
+  /* Text styling */
+  font-size: 2rem;
+  font-weight: 500;
+  font-family: 'Courier New', monospace;
+  color: #1f2937;
+  text-align: right;
+  
+  /* Handle long numbers */
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+/* ============================================
+   BUTTON GRID
+   ============================================ */
+
+/* Grid layout for buttons - 4 columns */
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* Base button styles */
+.btn {
+  height: 60px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  
+  /* Flexbox for centering text */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Button hover effect */
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Button active/pressed effect */
+.btn:active {
+  transform: translateY(0);
+}
+
+/* ============================================
+   BUTTON VARIANTS
+   ============================================ */
+
+/* Number buttons (0-9) */
+.btn-number {
+  background: #f3f4f6;
+  color: #1f2937;
+}
+
+.btn-number:hover {
+  background: #e5e7eb;
+}
+
+/* Operator buttons (+, -, *, /) */
+.btn-operator {
+  background: #e0e7ff;
+  color: #4f46e5;
+}
+
+.btn-operator:hover {
+  background: #c7d2fe;
+}
+
+/* Clear button (C) - destructive color */
+.btn-clear {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.btn-clear:hover {
+  background: #fecaca;
+}
+
+/* Equals button (=) */
+.btn-equals {
+  background: #4f46e5;
+  color: white;
+}
+
+.btn-equals:hover {
+  background: #4338ca;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* Adjust for smaller screens */
+@media (max-width: 400px) {
+  .calculator {
+    padding: 16px;
+  }
+  
+  .display {
+    font-size: 1.75rem;
+    padding: 16px;
+  }
+  
+  .btn {
+    height: 52px;
+    font-size: 1.1rem;
+  }
+  
+  .button-grid {
+    gap: 8px;
+  }
+}
+
+/* Adjust for very small screens */
+@media (max-width: 320px) {
+  .calculator-title {
+    font-size: 1.5rem;
+  }
+  
+  .display {
+    font-size: 1.5rem;
+  }
+  
+  .btn {
+    height: 48px;
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <!-- Link to CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Main container for the calculator -->
+  <div class="calculator-container">
+    <h1 class="calculator-title">Calculator</h1>
+    
+    <!-- Calculator card/wrapper -->
+    <div class="calculator">
+      <!-- Display screen showing input and results -->
+      <div class="display" id="display" aria-live="polite">0</div>
+      
+      <!-- Button grid container -->
+      <div class="button-grid">
+        <!-- Clear button (C) - resets the calculator -->
+        <button class="btn btn-clear" onclick="clearDisplay()">C</button>
+        <!-- Division operator -->
+        <button class="btn btn-operator" onclick="appendToDisplay('/')">/</button>
+        <!-- Multiplication operator -->
+        <button class="btn btn-operator" onclick="appendToDisplay('*')">*</button>
+        <!-- Subtraction operator -->
+        <button class="btn btn-operator" onclick="appendToDisplay('-')">-</button>
+        
+        <!-- Number buttons 7-9 -->
+        <button class="btn btn-number" onclick="appendToDisplay('7')">7</button>
+        <button class="btn btn-number" onclick="appendToDisplay('8')">8</button>
+        <button class="btn btn-number" onclick="appendToDisplay('9')">9</button>
+        <!-- Addition operator -->
+        <button class="btn btn-operator" onclick="appendToDisplay('+')">+</button>
+        
+        <!-- Number buttons 4-6 -->
+        <button class="btn btn-number" onclick="appendToDisplay('4')">4</button>
+        <button class="btn btn-number" onclick="appendToDisplay('5')">5</button>
+        <button class="btn btn-number" onclick="appendToDisplay('6')">6</button>
+        <!-- Equals button - calculates result -->
+        <button class="btn btn-equals" onclick="calculate()">=</button>
+        
+        <!-- Number buttons 1-3 and 0 -->
+        <button class="btn btn-number" onclick="appendToDisplay('1')">1</button>
+        <button class="btn btn-number" onclick="appendToDisplay('2')">2</button>
+        <button class="btn btn-number" onclick="appendToDisplay('3')">3</button>
+        <button class="btn btn-number" onclick="appendToDisplay('0')">0</button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Link to JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
